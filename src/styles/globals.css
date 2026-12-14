@@ -5,9 +5,9 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #0d0e10;
+  --background: #111015;
   --txtcolrdefault: #8d9094;
-  --colorAdd: #d7ff4a;
+  --colorAdd: #8b5cf6;
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
@@ -43,7 +43,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0d0e10;
+    --background: #111015;
     --txtcolrdefault: #8d9094;
   }
 }
@@ -58,7 +58,7 @@ body {
 #btn-template {
   background: var(--colorAdd);
   font-weight: 600;
-  @apply flex hover:opacity-85 text-black items-center justify-center p-2 rounded-lg;
+  @apply flex hover:opacity-90 text-white items-center justify-center p-2 rounded-lg;
 }
 #sidebar {
   height: min(calc(100vh - var(--header-h)), 820px);
